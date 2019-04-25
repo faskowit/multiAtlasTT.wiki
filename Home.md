@@ -8,8 +8,7 @@ Welcome to the multiAtlasTT wiki!
 * better user input checking
 * make a cool logo?
 
-
-* more python funcs
+* more output information
   * output some information:
   * stats about nVoxels
   * note possible missing regions (compared to LUT)
