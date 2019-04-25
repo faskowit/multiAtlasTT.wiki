@@ -12,7 +12,7 @@ Welcome to the multiAtlasTT wiki!
 * make a cool logo?
 
 * more python funcs
-* output some information:
-*  stats about nVoxels
-*  note possible missing regions (compared to LUT)
-*  run the freesurfer stats functions?
+  * output some information:
+  * stats about nVoxels
+  * note possible missing regions (compared to LUT)
+  * run the freesurfer stats functions?
